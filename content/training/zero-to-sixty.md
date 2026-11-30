@@ -6,6 +6,13 @@ card_text: "Our coached 12-week program for beginners. Coaching, structure, and 
 weight: 1
 ---
 
+{{< notice title="Join our info session on December 6!" cta_text="Join on Zoom" cta_url="https://us02web.zoom.us/j/88303021846?pwd=2YuxoNsqaC4SuSXt5q91T2maLh02Gn.1" >}}
+Curious about Zero to Sixty? Meet the 0-60 program leaders and Coach Megan, and get your questions answered before registration opens.
+
+- **When:** Sunday, December 6 at 7pm
+- **Where:** Online, on Zoom
+{{< /notice >}}
+
 {{< notice title="2027 registration opens in December!" >}}
 We offer this program once per year; it runs from late January to April. Registration for our 2027 program opens in early December 2026. There are only 30 spots and we sold out in 24 hours this year, so don't wait! [Join the interest list](https://forms.gle/9YHnx7mBgscofp3j8) and we'll email you when registration opens.
 
