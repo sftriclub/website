@@ -583,6 +583,7 @@ h1, h2, h3, h4 {
   text-align: left;
 }
 .notice-box > :last-child { margin-bottom: 0; }
+.notice-box__actions { margin-top: var(--space-md); }
 
 .notice-box__title {
   font-family: var(--font-display);

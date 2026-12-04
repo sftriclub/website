@@ -1,4 +1,5 @@
 <div class="notice-box">
   {{ with .Get "title" }}<div class="notice-box__title">{{ . }}</div>{{ end }}
   {{ .Inner | markdownify }}
+  {{ with .Get "cta_url" }}<p class="notice-box__actions"><a class="btn btn--primary" href="{{ . }}">{{ $.Get "cta_text" | default "Learn more" }}</a></p>{{ end }}
 </div>
